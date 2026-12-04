@@ -1,36 +1,36 @@
 {
-  "last_update": "2026-12-03",
-  "last_update_time": "2026-12-03 23:59:20",
+  "last_update": "2026-12-04",
+  "last_update_time": "2026-12-04 09:19:57",
   "schema_version": 7,
   "rate": {
     "prev": 3.89,
     "current": 3.89,
-    "prev_date": "2026-11-30",
-    "current_date": "2026-12-01"
+    "prev_date": "2026-12-01",
+    "current_date": "2026-12-02"
   },
   "yield_curve": {
-    "prev": 0.22,
-    "current": 0.21,
-    "prev_date": "2026-12-01",
-    "current_date": "2026-12-02"
+    "prev": 0.21,
+    "current": 0.22,
+    "prev_date": "2026-12-02",
+    "current_date": "2026-12-03"
   },
   "fed_assets": {
-    "prev": 6.741,
-    "current": 6.732,
-    "prev_date": "2026-11-18",
-    "current_date": "2026-11-25"
+    "prev": 6.732,
+    "current": 6.738,
+    "prev_date": "2026-11-25",
+    "current_date": "2026-12-02"
   },
   "reserves": {
-    "prev": 2.98,
-    "current": 2.964,
-    "prev_date": "2026-11-18",
-    "current_date": "2026-11-25"
+    "prev": 2.964,
+    "current": 2.905,
+    "prev_date": "2026-11-25",
+    "current_date": "2026-12-02"
   },
   "rrp": {
-    "prev": 0.57,
-    "current": 0.876,
-    "prev_date": "2026-12-01",
-    "current_date": "2026-12-02"
+    "prev": 0.876,
+    "current": 0.94,
+    "prev_date": "2026-12-02",
+    "current_date": "2026-12-03"
   },
   "nfci": {
     "prev": -0.42,
@@ -161,10 +161,10 @@
     "prev_date": "2026-09-01"
   },
   "fed_assets_month_change": {
-    "prev": -121.52,
-    "current": -135.91,
-    "current_date": "2026-11-25",
-    "reference_date": "2026-10-28"
+    "prev": -135.91,
+    "current": -103.72,
+    "current_date": "2026-12-02",
+    "reference_date": "2026-11-04"
   },
   "sp500_trend": {
     "prev": 7404.2,
@@ -320,12 +320,8 @@
       "unit": "%",
       "frequency": "daily",
       "transform": "level",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "points": [
-        {
-          "date": "2025-12-01",
-          "value": 3.89
-        },
         {
           "date": "2025-12-02",
           "value": 3.89
@@ -1785,6 +1781,10 @@
         {
           "date": "2026-12-01",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.89
         }
       ],
       "fetch_status": "ok"
@@ -1795,12 +1795,8 @@
       "unit": "百分點",
       "frequency": "daily",
       "transform": "level",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "points": [
-        {
-          "date": "2025-12-02",
-          "value": 0.58
-        },
         {
           "date": "2025-12-03",
           "value": 0.57
@@ -2800,6 +2796,10 @@
         {
           "date": "2026-12-02",
           "value": 0.21
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.22
         }
       ],
       "fetch_status": "ok"
@@ -2810,12 +2810,8 @@
       "unit": "兆美元",
       "frequency": "weekly",
       "transform": "level",
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "points": [
-        {
-          "date": "2025-11-26",
-          "value": 6.5524
-        },
         {
           "date": "2025-12-03",
           "value": 6.5358
@@ -3023,6 +3019,10 @@
         {
           "date": "2026-11-25",
           "value": 6.732
+        },
+        {
+          "date": "2026-12-02",
+          "value": 6.7378
         }
       ],
       "fetch_status": "ok"
@@ -3033,12 +3033,8 @@
       "unit": "億美元",
       "frequency": "weekly",
       "transform": "change4",
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "points": [
-        {
-          "date": "2025-11-26",
-          "value": -346.15
-        },
         {
           "date": "2025-12-03",
           "value": -369.51
@@ -3246,6 +3242,10 @@
         {
           "date": "2026-11-25",
           "value": -135.91
+        },
+        {
+          "date": "2026-12-02",
+          "value": -103.72
         }
       ],
       "fetch_status": "ok"
@@ -3256,12 +3256,8 @@
       "unit": "兆美元",
       "frequency": "weekly",
       "transform": "level",
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "points": [
-        {
-          "date": "2025-11-26",
-          "value": 2.8966
-        },
         {
           "date": "2025-12-03",
           "value": 2.8583
@@ -3469,6 +3465,10 @@
         {
           "date": "2026-11-25",
           "value": 2.9637
+        },
+        {
+          "date": "2026-12-02",
+          "value": 2.9054
         }
       ],
       "fetch_status": "ok"
@@ -3479,12 +3479,8 @@
       "unit": "十億美元",
       "frequency": "daily",
       "transform": "level",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "points": [
-        {
-          "date": "2025-12-02",
-          "value": 5.62
-        },
         {
           "date": "2025-12-03",
           "value": 2.514
@@ -4480,6 +4476,10 @@
         {
           "date": "2026-12-02",
           "value": 0.876
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.94
         }
       ],
       "fetch_status": "ok"
