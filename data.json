@@ -1,18 +1,18 @@
 {
-  "last_update": "2026-12-11",
-  "last_update_time": "2026-12-11 23:33:40",
+  "last_update": "2026-12-12",
+  "last_update_time": "2026-12-12 14:40:25",
   "schema_version": 7,
   "rate": {
     "prev": 3.89,
-    "current": 3.89,
-    "prev_date": "2026-12-08",
-    "current_date": "2026-12-09"
-  },
-  "yield_curve": {
-    "prev": 0.14,
-    "current": 0.15,
+    "current": 4.14,
     "prev_date": "2026-12-09",
     "current_date": "2026-12-10"
+  },
+  "yield_curve": {
+    "prev": 0.15,
+    "current": 0.14,
+    "prev_date": "2026-12-10",
+    "current_date": "2026-12-11"
   },
   "fed_assets": {
     "prev": 6.738,
@@ -27,10 +27,10 @@
     "current_date": "2026-12-09"
   },
   "rrp": {
-    "prev": 0.281,
-    "current": 2.645,
-    "prev_date": "2026-12-09",
-    "current_date": "2026-12-10"
+    "prev": 2.645,
+    "current": 0.376,
+    "prev_date": "2026-12-10",
+    "current_date": "2026-12-11"
   },
   "nfci": {
     "prev": -0.42,
@@ -167,151 +167,151 @@
     "reference_date": "2026-11-11"
   },
   "sp500_trend": {
-    "prev": 7258.07,
-    "current": 7046.57,
-    "prev_date": "2026-12-09",
-    "current_date": "2026-12-10",
-    "return_1d": -2.91,
-    "return_5d": -4.85,
-    "return_20d": -7.52,
-    "return_60d": -6.69,
-    "ma20": 7293.85,
-    "ma50": 7521.68,
-    "ma200": 7373.26,
+    "prev": 7046.57,
+    "current": 7066.17,
+    "prev_date": "2026-12-10",
+    "current_date": "2026-12-11",
+    "return_1d": 0.28,
+    "return_5d": -3.16,
+    "return_20d": -6.93,
+    "return_60d": -7.48,
+    "ma20": 7267.54,
+    "ma50": 7509.68,
+    "ma200": 7374.05,
     "above_ma20": false,
     "above_ma50": false,
     "above_ma200": false,
-    "distance_from_ma20": -3.39,
-    "distance_from_ma50": -6.32,
-    "distance_from_ma200": -4.43,
+    "distance_from_ma20": -2.77,
+    "distance_from_ma50": -5.91,
+    "distance_from_ma200": -4.18,
     "high_52w": 7818.93,
-    "drawdown_from_high": -9.88
+    "drawdown_from_high": -9.63
   },
   "nasdaq100_trend": {
-    "prev": 26852.44,
-    "current": 25980.12,
-    "prev_date": "2026-12-09",
-    "current_date": "2026-12-10",
-    "return_1d": -3.25,
-    "return_5d": -5.91,
-    "return_20d": -8.44,
-    "return_60d": -10.24,
-    "ma20": 26863.45,
-    "ma50": 28389.8,
-    "ma200": 28191.58,
+    "prev": 25980.12,
+    "current": 26312.85,
+    "prev_date": "2026-12-10",
+    "current_date": "2026-12-11",
+    "return_1d": 1.28,
+    "return_5d": -2.17,
+    "return_20d": -6.99,
+    "return_60d": -10.64,
+    "ma20": 26764.63,
+    "ma50": 28306.03,
+    "ma200": 28197.98,
     "above_ma20": false,
     "above_ma50": false,
     "above_ma200": false,
-    "distance_from_ma20": -3.29,
-    "distance_from_ma50": -8.49,
-    "distance_from_ma200": -7.84,
+    "distance_from_ma20": -1.69,
+    "distance_from_ma50": -7.04,
+    "distance_from_ma200": -6.69,
     "high_52w": 31224.69,
-    "drawdown_from_high": -16.8
+    "drawdown_from_high": -15.73
   },
   "nasdaq_composite_trend": {
-    "prev": 24063.38,
-    "current": 23334.34,
-    "prev_date": "2026-12-09",
-    "current_date": "2026-12-10",
-    "return_1d": -3.03,
-    "return_5d": -5.81,
-    "return_20d": -8.37,
-    "return_60d": -10.18,
-    "ma20": 24199.18,
-    "ma50": 25450.23,
-    "ma200": 25240.41,
+    "prev": 23334.34,
+    "current": 23587.96,
+    "prev_date": "2026-12-10",
+    "current_date": "2026-12-11",
+    "return_1d": 1.09,
+    "return_5d": -2.48,
+    "return_20d": -7.01,
+    "return_60d": -10.71,
+    "ma20": 24110.28,
+    "ma50": 25384.56,
+    "ma200": 25243.96,
     "above_ma20": false,
     "above_ma50": false,
     "above_ma200": false,
-    "distance_from_ma20": -3.57,
-    "distance_from_ma50": -8.31,
-    "distance_from_ma200": -7.55,
+    "distance_from_ma20": -2.17,
+    "distance_from_ma50": -7.08,
+    "distance_from_ma200": -6.56,
     "high_52w": 27599.89,
-    "drawdown_from_high": -15.45
+    "drawdown_from_high": -14.54
   },
   "largecap_equal_weight_trend": {
-    "prev": 2878.64,
-    "current": 2794.39,
-    "prev_date": "2026-12-09",
-    "current_date": "2026-12-10",
-    "return_1d": -2.93,
-    "return_5d": -3.86,
-    "return_20d": -4.94,
-    "return_60d": -0.94,
-    "ma20": 2847.91,
-    "ma50": 2859.31,
-    "ma200": 2784.85,
+    "prev": 2794.39,
+    "current": 2790.35,
+    "prev_date": "2026-12-10",
+    "current_date": "2026-12-11",
+    "return_1d": -0.14,
+    "return_5d": -3.68,
+    "return_20d": -4.11,
+    "return_60d": -1.68,
+    "ma20": 2841.93,
+    "ma50": 2858.99,
+    "ma200": 2785.42,
     "above_ma20": false,
     "above_ma50": false,
     "above_ma200": true,
-    "distance_from_ma20": -1.88,
-    "distance_from_ma50": -2.27,
-    "distance_from_ma200": 0.34,
+    "distance_from_ma20": -1.81,
+    "distance_from_ma50": -2.4,
+    "distance_from_ma200": 0.18,
     "high_52w": 2976.72,
-    "drawdown_from_high": -6.13
+    "drawdown_from_high": -6.26
   },
   "nasdaq100_equal_weight_trend": {
-    "prev": 11658.22,
-    "current": 11275.79,
-    "prev_date": "2026-12-09",
-    "current_date": "2026-12-10",
-    "return_1d": -3.28,
-    "return_5d": -4.54,
-    "return_20d": -6.35,
-    "return_60d": -5.31,
-    "ma20": 11502.58,
-    "ma50": 11868.37,
-    "ma200": 11675.52,
+    "prev": 11275.79,
+    "current": 11356.47,
+    "prev_date": "2026-12-10",
+    "current_date": "2026-12-11",
+    "return_1d": 0.72,
+    "return_5d": -2.3,
+    "return_20d": -4.77,
+    "return_60d": -5.4,
+    "ma20": 11474.15,
+    "ma50": 11848.71,
+    "ma200": 11679.53,
     "above_ma20": false,
     "above_ma50": false,
     "above_ma200": false,
-    "distance_from_ma20": -1.97,
-    "distance_from_ma50": -4.99,
-    "distance_from_ma200": -3.42,
+    "distance_from_ma20": -1.03,
+    "distance_from_ma50": -4.15,
+    "distance_from_ma200": -2.77,
     "high_52w": 12727.14,
-    "drawdown_from_high": -11.4
+    "drawdown_from_high": -10.77
   },
   "nasdaq_tech_trend": {
-    "prev": 14777.66,
-    "current": 14139.14,
-    "prev_date": "2026-12-09",
-    "current_date": "2026-12-10",
-    "return_1d": -4.32,
-    "return_5d": -7.11,
-    "return_20d": -10.52,
-    "return_60d": -14.85,
-    "ma20": 14581.53,
-    "ma50": 15913.43,
-    "ma200": 15762.05,
+    "prev": 14139.14,
+    "current": 14381.95,
+    "prev_date": "2026-12-10",
+    "current_date": "2026-12-11",
+    "return_1d": 1.72,
+    "return_5d": -2.13,
+    "return_20d": -7.96,
+    "return_60d": -14.94,
+    "ma20": 14519.31,
+    "ma50": 15836.09,
+    "ma200": 15771.71,
     "above_ma20": false,
     "above_ma50": false,
     "above_ma200": false,
-    "distance_from_ma20": -3.03,
-    "distance_from_ma50": -11.15,
-    "distance_from_ma200": -10.3,
+    "distance_from_ma20": -0.95,
+    "distance_from_ma50": -9.18,
+    "distance_from_ma200": -8.81,
     "high_52w": 18608.21,
-    "drawdown_from_high": -24.02
+    "drawdown_from_high": -22.71
   },
   "semiconductor_trend": {
-    "prev": 11863.2,
-    "current": 11307.82,
-    "prev_date": "2026-12-09",
-    "current_date": "2026-12-10",
-    "return_1d": -4.68,
-    "return_5d": -12.03,
-    "return_20d": -16.65,
-    "return_60d": -21.66,
-    "ma20": 12078.36,
-    "ma50": 13606.55,
-    "ma200": 14092.86,
+    "prev": 11307.82,
+    "current": 11787.25,
+    "prev_date": "2026-12-10",
+    "current_date": "2026-12-11",
+    "return_1d": 4.24,
+    "return_5d": -2.04,
+    "return_20d": -12.64,
+    "return_60d": -20.82,
+    "ma20": 11993.09,
+    "ma50": 13512.91,
+    "ma200": 14099.37,
     "above_ma20": false,
     "above_ma50": false,
     "above_ma200": false,
-    "distance_from_ma20": -6.38,
-    "distance_from_ma50": -16.89,
-    "distance_from_ma200": -19.76,
+    "distance_from_ma20": -1.72,
+    "distance_from_ma50": -12.77,
+    "distance_from_ma200": -16.4,
     "high_52w": 18757.24,
-    "drawdown_from_high": -39.71
+    "drawdown_from_high": -37.16
   },
   "history": {
     "rate": {
@@ -320,12 +320,8 @@
       "unit": "%",
       "frequency": "daily",
       "transform": "level",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "points": [
-        {
-          "date": "2025-12-09",
-          "value": 3.89
-        },
         {
           "date": "2025-12-10",
           "value": 3.89
@@ -1785,6 +1781,10 @@
         {
           "date": "2026-12-09",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.14
         }
       ],
       "fetch_status": "ok"
@@ -1795,12 +1795,8 @@
       "unit": "百分點",
       "frequency": "daily",
       "transform": "level",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "points": [
-        {
-          "date": "2025-12-10",
-          "value": 0.59
-        },
         {
           "date": "2025-12-11",
           "value": 0.62
@@ -2800,6 +2796,10 @@
         {
           "date": "2026-12-10",
           "value": 0.15
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0.14
         }
       ],
       "fetch_status": "ok"
@@ -3479,12 +3479,8 @@
       "unit": "十億美元",
       "frequency": "daily",
       "transform": "level",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "points": [
-        {
-          "date": "2025-12-10",
-          "value": 5.045
-        },
         {
           "date": "2025-12-11",
           "value": 2.874
@@ -4480,6 +4476,10 @@
         {
           "date": "2026-12-10",
           "value": 2.645
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0.376
         }
       ],
       "fetch_status": "ok"
@@ -7865,13 +7865,8 @@
       "unit": "點",
       "frequency": "daily",
       "transform": "level",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "points": [
-        {
-          "date": "2025-12-10",
-          "value": 6886.68,
-          "ma200": 6208.4474
-        },
         {
           "date": "2025-12-11",
           "value": 6901.0,
@@ -9126,6 +9121,11 @@
           "date": "2026-12-10",
           "value": 7046.57,
           "ma200": 7373.2644
+        },
+        {
+          "date": "2026-12-11",
+          "value": 7066.17,
+          "ma200": 7374.0509
         }
       ],
       "fetch_status": "ok"
@@ -9136,13 +9136,8 @@
       "unit": "點",
       "frequency": "daily",
       "transform": "level",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "points": [
-        {
-          "date": "2025-12-10",
-          "value": 25776.44,
-          "ma200": 22553.7801
-        },
         {
           "date": "2025-12-11",
           "value": 25686.68,
@@ -10397,6 +10392,11 @@
           "date": "2026-12-10",
           "value": 25980.12,
           "ma200": 28191.5826
+        },
+        {
+          "date": "2026-12-11",
+          "value": 26312.85,
+          "ma200": 28197.975
         }
       ],
       "fetch_status": "ok"
@@ -10407,13 +10407,8 @@
       "unit": "點",
       "frequency": "daily",
       "transform": "level",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "points": [
-        {
-          "date": "2025-12-10",
-          "value": 23654.16,
-          "ma200": 20464.3324
-        },
         {
           "date": "2025-12-11",
           "value": 23593.86,
@@ -11668,6 +11663,11 @@
           "date": "2026-12-10",
           "value": 23334.34,
           "ma200": 25240.4144
+        },
+        {
+          "date": "2026-12-11",
+          "value": 23587.96,
+          "ma200": 25243.9623
         }
       ],
       "fetch_status": "ok"
@@ -11678,13 +11678,8 @@
       "unit": "點",
       "frequency": "daily",
       "transform": "level",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "points": [
-        {
-          "date": "2025-12-10",
-          "value": 2569.62,
-          "ma200": 2396.9838
-        },
         {
           "date": "2025-12-11",
           "value": 2589.37,
@@ -12939,6 +12934,11 @@
           "date": "2026-12-10",
           "value": 2794.39,
           "ma200": 2784.8466
+        },
+        {
+          "date": "2026-12-11",
+          "value": 2790.35,
+          "ma200": 2785.4152
         }
       ],
       "fetch_status": "ok"
@@ -12949,13 +12949,8 @@
       "unit": "點",
       "frequency": "daily",
       "transform": "level",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "points": [
-        {
-          "date": "2025-12-10",
-          "value": 10579.33,
-          "ma200": 9703.1898
-        },
         {
           "date": "2025-12-11",
           "value": 10577.91,
@@ -14210,6 +14205,11 @@
           "date": "2026-12-10",
           "value": 11275.79,
           "ma200": 11675.5195
+        },
+        {
+          "date": "2026-12-11",
+          "value": 11356.47,
+          "ma200": 11679.5296
         }
       ],
       "fetch_status": "ok"
@@ -14220,13 +14220,8 @@
       "unit": "點",
       "frequency": "daily",
       "transform": "level",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "points": [
-        {
-          "date": "2025-12-10",
-          "value": 13171.02,
-          "ma200": 11340.3152
-        },
         {
           "date": "2025-12-11",
           "value": 13129.43,
@@ -15481,6 +15476,11 @@
           "date": "2026-12-10",
           "value": 14139.14,
           "ma200": 15762.0465
+        },
+        {
+          "date": "2026-12-11",
+          "value": 14381.95,
+          "ma200": 15771.712
         }
       ],
       "fetch_status": "ok"
@@ -15491,13 +15491,8 @@
       "unit": "點",
       "frequency": "daily",
       "transform": "level",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "points": [
-        {
-          "date": "2025-12-10",
-          "value": 9541.2,
-          "ma200": 7095.9237
-        },
         {
           "date": "2025-12-11",
           "value": 9470.63,
@@ -16752,6 +16747,11 @@
           "date": "2026-12-10",
           "value": 11307.82,
           "ma200": 14092.8598
+        },
+        {
+          "date": "2026-12-11",
+          "value": 11787.25,
+          "ma200": 14099.3715
         }
       ],
       "fetch_status": "ok"
