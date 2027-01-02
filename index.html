@@ -11,41 +11,51 @@
   <meta property="og:description" content="先用多個美股指數判斷深度熊市、熊市、牛熊分界、牛市或強勢牛市，再查看總經背景。" />
   <meta property="og:type" content="website" />
 
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=8" />
 </head>
 
-<body>
-  <div class="bg-glow bg-glow-1"></div>
-  <div class="bg-glow bg-glow-2"></div>
-
-  <header class="hero">
+<body class="regime-dashboard">
+  <a class="skip-link" href="#dashboard">跳至指標走勢</a>
+  <header class="hero" id="overview">
     <div class="container">
-      <nav class="topbar">
-        <div class="brand">
-          <div class="brand-mark">M</div>
-          <div>
-            <div class="brand-title">Equity Regime Intelligence</div>
-            <div class="brand-sub">Stock-market regime dashboard</div>
-          </div>
-        </div>
-
-        <div class="top-actions">
-          <span class="live-badge">
-            <span class="pulse"></span>
-            Daily Auto Update
+      <nav class="topbar" aria-label="網站導覽">
+        <a class="brand" href="#overview">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>
+            <span class="brand-title">Equity Regime Intelligence</span>
+            <span class="brand-sub">美股市場觀測</span>
           </span>
-          <button class="btn ghost" id="copyLinkBtn">複製分享網址</button>
+        </a>
+        <div class="page-nav">
+          <a href="#overview">市場總覽</a>
+          <a href="#dashboard">指標走勢</a>
+          <a href="#method">方法與來源</a>
+        </div>
+        <div class="top-actions">
+          <button type="button" class="btn ghost" id="copyLinkBtn">分享檢視 <span aria-hidden="true">↗</span></button>
+          <span id="share-status" class="sr-only" role="status"></span>
         </div>
       </nav>
 
-      <section class="market-first">
-        <aside class="market-panel bear-panel focus-panel" id="bear-panel">
+      <div class="overview-head">
+        <div>
+          <p class="eyebrow">U.S. MARKET REGIME</p>
+          <h1>美股市場總覽</h1>
+        </div>
+        <div class="data-stamp">
+          <span class="stamp-label">最近抓取 · 臺灣時間</span>
+          <strong id="last-update">讀取中</strong>
+        </div>
+      </div>
+
+      <section class="market-first" aria-label="市場判讀與關鍵指標">
+        <section class="market-panel bear-panel focus-panel" id="bear-panel" aria-labelledby="market-regime">
           <div class="focus-head">
             <div class="focus-copy">
-              <div class="eyebrow">目前美股市場狀態</div>
-              <div class="panel-v focus-verdict" id="market-regime">資料載入中</div>
+              <div class="eyebrow">牛熊判讀</div>
+              <h2 class="panel-v focus-verdict" id="market-regime">資料載入中</h2>
               <p class="regime-note focus-note" id="market-note">
-                正在檢查廣泛市場、科技股與市場廣度代理。
+                正在讀取廣泛市場、科技股與等權重指數。
               </p>
             </div>
 
@@ -56,6 +66,7 @@
             </div>
           </div>
 
+          <div class="regime-track" id="regime-track" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><span></span></div>
           <div class="market-regime-ladder" id="market-regime-ladder" aria-label="美股牛熊市場位置量表">
             <div class="regime-zone zone-deep-bear" id="regime-zone-deep-bear">
               <span class="zone-range">0–19</span>
@@ -79,26 +90,28 @@
             </div>
           </div>
           <div class="regime-ladder-caption">
-            <span>0 分偏空，100 分偏多</span>
-            <b id="regime-position-text">目前位置：讀取中</b>
+            <span id="regime-position-text" class="sr-only">目前位置：讀取中</span>
           </div>
 
-          <div class="focus-section-label">三個核心確認</div>
+          <div class="focus-section-label">評分分項</div>
           <div class="regime-split market-split-three focus-pillars">
             <div class="regime-score-card" id="broad-market-card">
               <div class="regime-score-head"><span>廣泛市場</span><b id="broad-market-score">--</b></div>
               <strong id="broad-market-regime">資料載入中</strong>
               <p id="broad-market-detail">大型股與綜合指數。</p>
+              <span class="pillar-track" aria-hidden="true"></span>
             </div>
             <div class="regime-score-card" id="tech-market-card">
               <div class="regime-score-head"><span>科技／成長股</span><b id="tech-market-score">--</b></div>
               <strong id="tech-market-regime">資料載入中</strong>
               <p id="tech-market-detail">科技板塊與半導體。</p>
+              <span class="pillar-track" aria-hidden="true"></span>
             </div>
             <div class="regime-score-card" id="breadth-market-card">
               <div class="regime-score-head"><span>市場廣度代理</span><b id="breadth-market-score">--</b></div>
               <strong id="breadth-market-regime">資料載入中</strong>
               <p id="breadth-market-detail">等權重是否同步。</p>
+              <span class="pillar-track" aria-hidden="true"></span>
             </div>
           </div>
 
@@ -127,29 +140,59 @@
             </div>
           </details>
 
-          <div class="focus-footer">
-            <span>抓取時間：<b id="last-update">--</b></span>
-            <span>版本：<b>7.1</b></span>
-            <span>主判斷：<b>股票市場</b></span>
+        </section>
+
+        <aside class="market-pulse" aria-labelledby="pulse-title">
+          <header class="pulse-head">
+            <h2 id="pulse-title">關鍵指標</h2>
+            <span>較 5 期前</span>
+          </header>
+          <div class="pulse-list" id="market-pulse">
+            <a class="pulse-row" href="#history-market" data-indicator="sp500_trend"><span class="pulse-name"><strong>S&amp;P 500</strong><time>讀取中</time></span><span class="pulse-data"><strong>—</strong><small></small></span><span class="pulse-arrow" aria-hidden="true">↗</span></a>
+            <a class="pulse-row" href="#history-market" data-indicator="nasdaq100_trend"><span class="pulse-name"><strong>Nasdaq-100</strong><time>讀取中</time></span><span class="pulse-data"><strong>—</strong><small></small></span><span class="pulse-arrow" aria-hidden="true">↗</span></a>
+            <a class="pulse-row" href="#history-stress" data-indicator="vix"><span class="pulse-name"><strong>VIX 波動率</strong><time>讀取中</time></span><span class="pulse-data"><strong>—</strong><small></small></span><span class="pulse-arrow" aria-hidden="true">↗</span></a>
+            <a class="pulse-row" href="#history-stress" data-indicator="hy_spread"><span class="pulse-name"><strong>高收益債利差</strong><time>讀取中</time></span><span class="pulse-data"><strong>—</strong><small></small></span><span class="pulse-arrow" aria-hidden="true">↗</span></a>
           </div>
-          <div id="data-health" class="data-health" role="status"></div><div class="score-disclaimer focus-disclaimer">總經、通膨與就業只用來解釋市場背景，不會直接改變首頁牛熊判斷。</div>
+          <p id="data-health" class="data-health" role="status">正在讀取市場資料日期。</p>
         </aside>
       </section>
+      <div class="overview-foot">
+        <span>股市趨勢與風險指標決定總分。通膨、就業與流動性提供背景。</span>
+        <a href="#method">查看評分方法 <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </header>
 
   <main class="container">
-    <nav class="metric-nav" aria-label="指標分類"><a href="#history-market">股市</a><a href="#history-stress">風險</a><a href="#history-inflation">通膨</a><a href="#history-labor">就業</a><a href="#history-liquidity">流動性</a></nav>
-
-    <section class="section-head" id="dashboard">
+    <section class="section-head workspace-head" id="dashboard">
       <div>
-        <div class="eyebrow">Dashboard</div>
-        <h2>從走勢讀懂市場</h2>
+        <p class="eyebrow">INDICATOR CHARTS</p>
+        <h2>指標走勢</h2>
       </div>
-      <p>
-        選擇指標，看走勢與簡短解讀；需要背景或完整數字時，再展開「如何判讀與數據明細」。
-      </p>
+      <p>查看指標的變化、資料日期與判讀依據。</p>
     </section>
+    <div class="workspace-controls">
+      <form class="indicator-finder" id="indicator-finder">
+        <label for="indicator-query">搜尋指標</label>
+        <div class="finder-fields">
+          <input type="search" id="indicator-query" placeholder="例 S&amp;P 500、核心 PCE" autocomplete="off" disabled />
+          <select id="indicator-match" aria-label="符合的指標" disabled><option>正在載入指標</option></select>
+          <button type="submit" disabled>查看</button>
+        </div>
+        <span class="sr-only" id="finder-status" role="status"></span>
+      </form>
+      <div class="period-control">
+        <span id="global-period-label">全部圖表期間</span>
+        <div class="chart-periods" role="group" aria-labelledby="global-period-label" id="global-periods">
+          <button type="button" data-global-days="90" aria-pressed="false" disabled>近 3 個月</button>
+          <button type="button" data-global-days="180" aria-pressed="false" disabled>近半年</button>
+          <button type="button" data-global-days="365" aria-pressed="true" disabled>近一年</button>
+        </div>
+      </div>
+    </div>
+    <nav class="metric-nav" aria-label="指標分類">
+      <a href="#history-market">股市</a><a href="#history-stress">風險</a><a href="#history-labor">就業</a><a href="#history-liquidity">流動性</a><a href="#history-inflation">通膨</a><a href="#history-rates">基準利率</a><a href="#history-curve">殖利率曲線</a><a href="#history-consumption">消費</a>
+    </nav>
 
     <section class="dashboard-grid">
 
@@ -441,7 +484,7 @@
         <div class="card-top">
           <div>
             <span class="card-icon">M</span>
-            <h3>熊市趨勢確認</h3>
+            <h3>股市趨勢</h3>
           </div>
           <span class="tag">Trend</span>
         </div>
@@ -495,7 +538,7 @@
 
     </section>
 
-    <details class="methodology"><summary>評分方法與資料說明</summary><p>市場強度為自訂趨勢評分，並非上漲機率，也不是經驗證的報酬預測。指數權重：S&amp;P 500 25%、Nasdaq-100 20%、Nasdaq Composite 15%、大型股等權重 15%、Nasdaq-100 等權重 10%、科技板塊 10%、半導體 5%。</p><p>單項評分依據：站上 200 日線 25 分、50 日線高於 200 日線 15 分、站上 50 日線 10 分、距高點回撤 25 分、60 日報酬 15 分、20 日報酬 10 分；依條件分級給分。VIX 調整 −10 至 +2 分，信用利差調整 −7 至 +1 分；分歧與同步轉空時另設分數上限。資料缺漏會重新分配可用權重，必須至少保留 55% 原始權重才顯示總分。</p><p>廣度分項以等權重及綜合指數作為代理，並非直接統計上漲家數。走勢圖使用 FRED 最新修訂後歷史數據；月資料日期代表所屬月份，並非發布日。非交易日略過，長時間資料中斷則斷線呈現。已移除停止更新的 USSLIND 指標。</p><p>初領失業金來源為美國勞工部就業與訓練管理局；有效聯邦基金利率並非政策目標區間。圖表不回填歷史市場總分，避免將最新修訂資料誤當成當時可得的訊號。</p></details>
+    <details class="methodology" id="method"><summary>評分方法與資料說明</summary><p>市場強度為自訂趨勢評分，並非上漲機率，也不是經驗證的報酬預測。指數權重：S&amp;P 500 25%、Nasdaq-100 20%、Nasdaq Composite 15%、大型股等權重 15%、Nasdaq-100 等權重 10%、科技板塊 10%、半導體 5%。</p><p>單項評分依據：站上 200 日線 25 分、50 日線高於 200 日線 15 分、站上 50 日線 10 分、距高點回撤 25 分、60 日報酬 15 分、20 日報酬 10 分；依條件分級給分。VIX 調整 −10 至 +2 分，信用利差調整 −7 至 +1 分；分歧與同步轉空時另設分數上限。資料缺漏會重新分配可用權重，必須至少保留 55% 原始權重才顯示總分。</p><p>廣度分項以等權重及綜合指數作為代理，並非直接統計上漲家數。走勢圖使用 FRED 最新修訂後歷史數據；月資料日期代表所屬月份，並非發布日。非交易日略過，長時間資料中斷則斷線呈現。已移除停止更新的 USSLIND 指標。</p><p>初領失業金來源為美國勞工部就業與訓練管理局；有效聯邦基金利率並非政策目標區間。圖表不回填歷史市場總分，避免將最新修訂資料誤當成當時可得的訊號。</p></details>
     <section class="guide-grid">
       <article class="guide-card">
         <h3>如何快速判讀？</h3>
@@ -516,7 +559,7 @@
       </article>
     </section>
 
-    <section class="sources">
+    <section class="sources" id="sources">
       <div class="section-head">
         <div>
           <div class="eyebrow">Sources</div>
@@ -562,13 +605,13 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div>© <span id="year"></span> Macro Intelligence Dashboard</div>
+      <div>© <span id="year"></span> Equity Regime Intelligence <span class="release">v8.0</span></div>
       <div>資料僅供研究與觀察，不構成投資建議</div>
     </div>
   </footer>
 
   <script src="interpretation.js" defer></script>
-  <script src="charts.js" defer></script>
+  <script src="charts.js?v=8" defer></script>
   <script>
     if ("scrollRestoration" in history) {
       history.scrollRestoration = "manual";
@@ -582,16 +625,31 @@
 
     document.getElementById("year").textContent = new Date().getFullYear();
 
-    document.getElementById("copyLinkBtn").addEventListener("click", async () => {
-      const cleanUrl = window.location.origin + window.location.pathname;
-
+    const copyButton = document.getElementById("copyLinkBtn");
+    const copyLabel = copyButton.innerHTML;
+    let copyReset;
+    copyButton.addEventListener("click", async () => {
+      const url = window.location.href;
       try {
-        await navigator.clipboard.writeText(cleanUrl);
-        alert("已複製分享網址！");
-      } catch (e) {
-        prompt("請手動複製網址：", cleanUrl);
+        await navigator.clipboard.writeText(url);
+        copyButton.textContent = "已複製連結";
+        document.getElementById("share-status").textContent = "已複製分享連結。";
+        clearTimeout(copyReset);
+        copyReset = setTimeout(() => { copyButton.innerHTML = copyLabel; }, 2200);
+      } catch {
+        window.prompt("請複製這個檢視連結", url);
       }
     });
+
+    const method = document.getElementById("method");
+    function revealMethod() {
+      if (window.location.hash === "#method") method.open = true;
+    }
+    document.querySelectorAll('a[href="#method"]').forEach(link => {
+      link.addEventListener("click", () => { method.open = true; });
+    });
+    window.addEventListener("hashchange", revealMethod);
+    revealMethod();
 
     const toValidNumber = (value) => {
       if (value === null || value === undefined || value === "") return null;
@@ -1285,6 +1343,7 @@
       if (card) {
         card.classList.remove("good", "warn", "bad", "elevated");
         card.classList.add(state.level);
+        if (score !== null) card.style.setProperty("--score", `${score}%`);
       }
       setText(regimeId, state.label);
       setText(scoreId, score === null ? "--" : `${score} / 100`);
@@ -1310,6 +1369,10 @@
           el.setAttribute("aria-current", "true");
         }
       });
+
+      const track = document.getElementById("regime-track");
+      track.classList.toggle("has-score", score !== null && score !== undefined);
+      track.style.setProperty("--score", `${score ?? 0}%`);
 
       const position = score === null || score === undefined
         ? "目前位置：資料不足"
@@ -1495,7 +1558,7 @@
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
 
-        setText("last-update", `${data.last_update_time || data.last_update} 台北`);
+        setText("last-update", data.last_update_time || data.last_update || "時間不明");
 
         setText("rate-prev", formatNumber(data.rate?.prev, 2));
         setText("rate-current", formatNumber(data.rate?.current, 2));
@@ -1578,6 +1641,8 @@
 
         if (regime) regime.textContent = "資料載入失敗";
         if (note) note.textContent = "請確認 data.json 是否存在，或稍後重新整理頁面。";
+        setText("last-update", "抓取狀態無法確認");
+        setText("data-health", "暫時無法取得市場資料。");
         renderRegimeLadder(null, "資料不足");
       }
     }
